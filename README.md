@@ -28,5 +28,5 @@ Hi, I'm [Your Name] 👋
 
 🤝 Connect With Me
 
-- LinkedIn: [Your LinkedIn Profile URL]
-- GitHub: [Your GitHub Profile URL]
+- LinkedIn: [https://www.linkedin.com/in/mohammad-aadhil-86a2a2373?utm_source=share_via&utm_content=profile&utm_medium=member_android]
+- GitHub: []
